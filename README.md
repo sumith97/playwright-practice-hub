@@ -109,7 +109,7 @@ Turn on **Chaos Mode** (header toggle) to replay any challenge under injected la
 | `npm run dev` | web + api together |
 | `npm run dev:web` / `dev:api` | just one of them |
 | `npm run build` | production build of the SPA |
-| `npm run typecheck` | TS check of the web app |
+| `npm run typecheck` | TS check of the web app and API |
 | `npm run test:examples` | reference suite, Chromium |
 | `npm run test:examples:all` | reference suite, all three engines |
 | `npm run report` | browse the latest HTML report at localhost:9323 |

@@ -28,7 +28,7 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install --with-deps
 
-      - name: Typecheck the web app
+      - name: Typecheck the web app and API
         run: npm run typecheck
 
       - name: Run reference suite (shard ${{ matrix.shard }}/3)

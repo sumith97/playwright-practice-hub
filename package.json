@@ -12,7 +12,7 @@
     "dev:api": "npm run dev -w apps/api",
     "build": "npm run build -w apps/web",
     "start:api": "npm run start -w apps/api",
-    "typecheck": "tsc -p apps/web --noEmit",
+    "typecheck": "tsc -p apps/web --noEmit && tsc -p apps/api --noEmit",
     "test:examples": "playwright test --project=chromium",
     "test:examples:all": "playwright test",
     "report": "playwright show-report",
